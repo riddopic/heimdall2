@@ -3440,9 +3440,9 @@
     typescript "~6.0.2"
 
 "@nestjs/common@^12.0.1":
-  version "12.5.1"
-  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-12.5.1.tgz#97e880f5404092ca62729ce2fc49ba11f47a5306"
-  integrity sha512-hLs7EN+F6qByf9JjWyu0/hOcB7vWoV0jagpfwt1CeE9Iapr1EAoAHiysW9nIAkWmWfsMMGuzilQE9Ky8E7qrYA==
+  version "12.7.0"
+  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-12.7.0.tgz#27f510166864e46e5f8671a00ddf860df722cb32"
+  integrity sha512-V7EzM69SjClol6kPrnq/u3RlDQoq6aQUN4iWIuqoZQ/CxX9LRrGLyQYPDHCleI2Jts8f2/T7Wph1cU3FQ3/dnQ==
   dependencies:
     uid "2.0.2"
     "@standard-schema/spec" "1.1.0"
