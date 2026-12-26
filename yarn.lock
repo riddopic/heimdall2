@@ -3510,9 +3510,9 @@
     path-to-regexp "8.4.2"
 
 "@nestjs/testing@^12.0.1":
-  version "12.5.1"
-  resolved "https://registry.yarnpkg.com/@nestjs/testing/-/testing-12.5.1.tgz#11b5d69861ddd5f38de177dda088e7aee9f89a41"
-  integrity sha512-k4cSasrAc1ur/Pgd4NJc7NxDYM0ZPc/XF7P670QddF/yWbX1XHqjnU4q51AK/zviwDXfCiyVzEJ87ZOh6rzboA==
+  version "12.7.6"
+  resolved "https://registry.yarnpkg.com/@nestjs/testing/-/testing-12.7.6.tgz#684f7bd479203f0296fb307ddb62faa97122dbe6"
+  integrity sha512-Ljim5odS1Qbe2f51oFOn/RHPqvBg8Y2LTcqS8589sS+MrrJA8Svb8MwvdTWyDBqiXQdfQOAvMYbkAr8CHjiBGg==
   dependencies:
     tslib "2.9.1"
 
