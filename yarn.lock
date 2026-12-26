@@ -3463,9 +3463,9 @@
     tslib "2.9.1"
 
 "@nestjs/jwt@^12.0.1":
-  version "12.0.4"
-  resolved "https://registry.yarnpkg.com/@nestjs/jwt/-/jwt-12.0.4.tgz#bd46f827599b94efcfed8928bc48a6217d2ccffb"
-  integrity sha512-A5mA2kOQhm4xgLKrWGbH9lTdh4GX/WAkABpFLA+v0S1Eu11eyCE5CVRF5Wt9O+8rcmIlaV8sprdiMNNm01gHpg==
+  version "12.0.6"
+  resolved "https://registry.yarnpkg.com/@nestjs/jwt/-/jwt-12.0.6.tgz#cd72b7e1e1fb310733a8c41d3d65db0a2f543c8f"
+  integrity sha512-7a0R+lBv/z5ylwInmPhx5gcgSRo+qe2YrkNVegeaddffl0Gbr86OZn/0yZT4tx1FosHwYKJkWRE3aOTioPFmsw==
   dependencies:
     "@types/jsonwebtoken" "9.0.10"
     jsonwebtoken "9.0.3"
