@@ -3471,9 +3471,9 @@
     jsonwebtoken "9.0.3"
 
 "@nestjs/passport@^12.0.0":
-  version "12.0.1"
-  resolved "https://registry.yarnpkg.com/@nestjs/passport/-/passport-12.0.1.tgz#11e8c9759ed2da3d7985b0bcaf273fea9342eee2"
-  integrity sha512-GJNuSMrh4QjouB3nlztNOreWvu1IigJzY3hOiVtiNfFE4XOlznsUXQk7WAq0XnsOUvHusjYF3//9of0gEzm/+Q==
+  version "12.0.3"
+  resolved "https://registry.yarnpkg.com/@nestjs/passport/-/passport-12.0.3.tgz#0a85de53e4f889a7c1a12048ce69d64451d178aa"
+  integrity sha512-qMuFnktvTGA/zCLNOWPD5378JIcYs4MdZwaeNKJWoe3I93Ysqbc5x0x270vzDWb7Yvv5lKhmlejSa2kchlELug==
 
 "@nestjs/platform-express@^12.0.1":
   version "12.6.0"
