@@ -18400,10 +18400,10 @@ quick-lru@^5.1.1:
   resolved "https://registry.npmjs.org/quick-lru/-/quick-lru-5.1.1.tgz#366493e6b3e42a3a6885e2e99d18f80fb7a8c932"
   integrity sha512-WuyALRjWPDGtt/wzJiadO5AXY+8hZ80hVpe6MyivgraREW751X3SbhRvG3eLKOYN+8VEvqLcf3wdnt44Z4S4SA==
 
-quicktype-core@26.0.0:
-  version "26.0.0"
-  resolved "https://registry.yarnpkg.com/quicktype-core/-/quicktype-core-26.0.0.tgz#48dc480a67527f3eed8e58e17b2781218dcd0d6d"
-  integrity sha512-tLSe2RkSj7c7ocTc+QMuQDGgEetGhZvKXLv1vNwpAQX2x8oOGYU9KSgJdIP9Qvy5hm47S2k3ZAX1LQAdS75JaA==
+quicktype-core@26.1.1:
+  version "26.1.1"
+  resolved "https://registry.yarnpkg.com/quicktype-core/-/quicktype-core-26.1.1.tgz#058276040c3f019f28749a3309a1ddb8f8a7cce6"
+  integrity sha512-PUcOlKuKdK7U6YjCdxU7FzWYd7Aovk3qCe2qAZevD8MzhiF6vonMCT9zUAlBfnZFI9DLNfP5GLrtHY+3M8YxPQ==
   dependencies:
     "@glideapps/ts-necessities" "2.2.3"
     "@types/readable-stream" "4.0.10"
@@ -18419,28 +18419,28 @@ quicktype-core@26.0.0:
     wordwrap "^1.0.0"
     yaml "^2.9.0"
 
-quicktype-graphql-input@26.0.0:
-  version "26.0.0"
-  resolved "https://registry.yarnpkg.com/quicktype-graphql-input/-/quicktype-graphql-input-26.0.0.tgz#90549d6321be474ee2193498257b5542d4255e45"
-  integrity sha512-bI129FVf6LLrG+6rh0gB9905oqNN0oGuZYIS0gV3V3C4JEdaR2qavdM/r925pUISwM3frrYE4McSDsuAzrHRTw==
+quicktype-graphql-input@26.1.1:
+  version "26.1.1"
+  resolved "https://registry.yarnpkg.com/quicktype-graphql-input/-/quicktype-graphql-input-26.1.1.tgz#41f36a94659bf4b8f544d25697b78bfe56ba719f"
+  integrity sha512-ODKjdC7kI2UxSdm1K72+DSU4zmA2vy2UfTkA1cFS0/3+eqfSWAluNAn2YEt3ClAiNO2kgmwRVrMZSSR09MdVDg==
   dependencies:
     collection-utils "^1.0.1"
     graphql "^16.11.0"
-    quicktype-core "26.0.0"
+    quicktype-core "26.1.1"
 
-quicktype-typescript-input@26.0.0:
-  version "26.0.0"
-  resolved "https://registry.yarnpkg.com/quicktype-typescript-input/-/quicktype-typescript-input-26.0.0.tgz#2bab2af996e317f7a5008ddb6393986ae67eb86d"
-  integrity sha512-8Fo23bQ2yON2VdjIgPvzLx0nqaqjgUb/xIBcYjd0D4U5cWJ7oABLeNRH0krcSrFp9ez5qDPHB2xbkSLXNFaW9w==
+quicktype-typescript-input@26.1.1:
+  version "26.1.1"
+  resolved "https://registry.yarnpkg.com/quicktype-typescript-input/-/quicktype-typescript-input-26.1.1.tgz#ee878828ed33b4ef9cdb559c1b9c15a03754e930"
+  integrity sha512-UM3L1lalKrrrifopQztxJ54kFVedcDavozy9OQafxrWD/qWs8tIMIOLBCXWKm89ylMmSI0ukW78WxqK++AmPvg==
   dependencies:
-    quicktype-core "26.0.0"
+    quicktype-core "26.1.1"
     typescript "5.9.3"
     typescript-json-schema "0.67.4"
 
 quicktype@^26.0.0:
-  version "26.0.0"
-  resolved "https://registry.yarnpkg.com/quicktype/-/quicktype-26.0.0.tgz#04c872769665f473e805528b37e1bad6d8a21c3c"
-  integrity sha512-6sGRYEe3402KFTVKhqnsE6Z6Jdi5jryc/6cg+A8kx3dvIy01Ex35OcuuuZUZDbvzFw+1fkseCpLpbGhDS3uLJA==
+  version "26.1.1"
+  resolved "https://registry.yarnpkg.com/quicktype/-/quicktype-26.1.1.tgz#ad945ccb1448356eb881638904c4ca06fe666240"
+  integrity sha512-GLgkHwljPx58VkMP4suN0mBFsOAs3CjDE7fG50GTZrmicHtt+C0+a6KHYOrqg5poSjKL3cxc+Jl1DCDB+pUqOA==
   dependencies:
     "@glideapps/ts-necessities" "^2.2.3"
     "@types/readable-stream" "4.0.10"
@@ -18451,9 +18451,9 @@ quicktype@^26.0.0:
     graphql "^16.11.0"
     lodash "^4.18.1"
     moment "^2.30.1"
-    quicktype-core "26.0.0"
-    quicktype-graphql-input "26.0.0"
-    quicktype-typescript-input "26.0.0"
+    quicktype-core "26.1.1"
+    quicktype-graphql-input "26.1.1"
+    quicktype-typescript-input "26.1.1"
     readable-stream "^4.5.2"
     stream-json "3.5.0"
     string-to-stream "^3.0.1"
