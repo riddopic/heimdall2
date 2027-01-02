@@ -3440,15 +3440,14 @@
     typescript "~6.0.2"
 
 "@nestjs/common@^12.0.1":
-  version "12.5.1"
-  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-12.5.1.tgz#97e880f5404092ca62729ce2fc49ba11f47a5306"
-  integrity sha512-hLs7EN+F6qByf9JjWyu0/hOcB7vWoV0jagpfwt1CeE9Iapr1EAoAHiysW9nIAkWmWfsMMGuzilQE9Ky8E7qrYA==
+  version "12.8.0"
+  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-12.8.0.tgz#4e24e66d7cfc70407328fc4f3f5e8ce24548d02b"
+  integrity sha512-YeuIzOVgo/hGiKdNXlPZErrinLpl+1DKhGaEbqfWtCDfau8ytPsvXHfG9kYnIE5yLXoIcAJ6QlWC0D1Ucqyyiw==
   dependencies:
     uid "2.0.2"
     "@standard-schema/spec" "1.1.0"
     file-type "22.3.0"
     iterare "1.2.1"
-    load-esm "1.0.3"
     tslib "2.9.1"
 
 "@nestjs/core@^12.0.1":
@@ -15331,11 +15330,6 @@ listr2@^9.0.5:
     log-update "^6.1.0"
     rfdc "^1.4.1"
     wrap-ansi "^9.0.0"
-
-load-esm@1.0.3:
-  version "1.0.3"
-  resolved "https://registry.yarnpkg.com/load-esm/-/load-esm-1.0.3.tgz#2073afe3da63902c323e80d9f135c301173ac92c"
-  integrity sha512-v5xlu8eHD1+6r8EHTg6hfmO97LN8ugKtiXcy5e6oN72iD2r6u0RPfLl6fxM+7Wnh2ZRq15o0russMst44WauPA==
 
 load-json-file@7.0.1:
   version "7.0.1"
